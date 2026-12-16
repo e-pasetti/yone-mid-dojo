@@ -1,0 +1,2 @@
+YONE MID DOJO — v1
+Aprire index.html in un browser con JavaScript. Su iPad, per installare come PWA, pubblicare tutti i file della cartella su hosting statico HTTPS (es. GitHub Pages), aprire il link in Safari, Condividi > Aggiungi alla schermata Home. Aprire online una prima volta per la cache offline. Il file locale può aprirsi in anteprima senza eseguire JavaScript su iPadOS. Nessun server applicativo richiesto.
